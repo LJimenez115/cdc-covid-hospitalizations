@@ -1,0 +1,22 @@
+{
+  "dataset": "Weekly United States COVID-19 Hospitalization Metrics by County (Historical) – ARCHIVED",
+  "publisher": "CDC Division of Healthcare Quality Promotion Surveillance Branch, National Healthcare Safety Network",
+  "dataset_id": "82ci-krud",
+  "source_page": "https://data.cdc.gov/d/82ci-krud",
+  "export_url": "https://data.cdc.gov/api/v3/views/82ci-krud/export.csv",
+  "retrieved_date": "2026-12-30",
+  "source_file": "data/raw/cdc_82ci_krud.csv",
+  "sha256": "ad3a0c6a0fc1e1d69fc20abae7374cd3fc49630220c71f80f5652e4f4be258b9",
+  "bytes": 44567893,
+  "rows": 170846,
+  "columns": 22,
+  "source_weeks": [
+    "2023-05-06",
+    "2024-04-27"
+  ],
+  "analysis_weeks": [
+    "2023-05-06",
+    "2024-04-20"
+  ],
+  "source_license_id": "USGOV_WORKS"
+}

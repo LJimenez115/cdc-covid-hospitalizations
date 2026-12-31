@@ -1,0 +1,40 @@
+-- Run from the project folder with the original CDC CSV in data/raw/.
+\set ON_ERROR_STOP on
+BEGIN;
+DO $$
+BEGIN
+    IF current_database() <> 'cdc_covid_hospitalizations' THEN
+        RAISE EXCEPTION 'Connect to the cdc_covid_hospitalizations database first.';
+    END IF;
+END $$;
+
+\ir sql/01_create_schema.sql
+-- Replace the snapshot in one transaction so a failed import rolls back.
+TRUNCATE covid.raw_county_week;
+\copy covid.raw_county_week FROM 'data/raw/cdc_82ci_krud.csv' WITH (FORMAT csv, HEADER MATCH)
+\ir sql/02_clean_data.sql
+
+DO $$
+BEGIN
+    IF (SELECT count(*) FROM covid.raw_county_week) <> 170846
+       OR (SELECT count(DISTINCT week_ending) FROM covid.hsa_week) <> 51 THEN
+        RAISE EXCEPTION 'The input does not match the documented CDC snapshot.';
+    END IF;
+    IF EXISTS (
+        SELECT 1
+        FROM covid.county_week
+        WHERE week_ending BETWEEN DATE '2023-05-06' AND DATE '2024-04-20'
+        GROUP BY fips_code, week_ending
+        HAVING count(*) > 1
+    ) OR EXISTS (
+        SELECT 1
+        FROM covid.county_week
+        WHERE week_ending BETWEEN DATE '2023-05-06' AND DATE '2024-04-20'
+        GROUP BY hsa_id, week_ending
+        HAVING count(DISTINCT (hsa_population, admissions, admissions_per_100k,
+                              inpatient_bed_pct, icu_bed_pct)) > 1
+    ) THEN
+        RAISE EXCEPTION 'The analysis window contains duplicate county rows or conflicting service-area metrics.';
+    END IF;
+END $$;
+COMMIT;

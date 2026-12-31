@@ -1,0 +1,213 @@
+chart,week_ending,series,rate_per_100k,admissions,covered_population,reporting_areas
+Florida area peaks,2023-09-02,01. Sarasota - Charlotte,18.6,123,660653,1
+Florida area peaks,2023-09-09,02. Alachua - Columbia,18.5,98,528345,1
+Florida area peaks,2023-09-02,03. Hillsborough - Pinellas,16.8,538,3194831,1
+Florida area peaks,2023-09-02,04. Osceola,15.7,59,375751,1
+Florida area peaks,2023-09-02,05. Polk - Highlands,14.0,120,857935,1
+Florida area peaks,2023-09-09,06. Leon - Gadsden,13.8,62,447768,1
+Florida area peaks,2023-08-26,07. Brevard - Indian River,13.3,101,761865,1
+Florida area peaks,2023-08-19,08. Palm Beach - St. Lucie,13.1,265,2028235,1
+Pooled trend,2023-05-06,Areas serving Florida,3.89,845,21713274,17
+Pooled trend,2023-05-13,Areas serving Florida,3.92,851,21713274,17
+Pooled trend,2023-05-20,Areas serving Florida,3.60,781,21713274,17
+Pooled trend,2023-05-27,Areas serving Florida,3.56,774,21713274,17
+Pooled trend,2023-06-03,Areas serving Florida,3.68,800,21713274,17
+Pooled trend,2023-06-10,Areas serving Florida,3.80,826,21713274,17
+Pooled trend,2023-06-17,Areas serving Florida,3.50,759,21713274,17
+Pooled trend,2023-06-24,Areas serving Florida,3.74,811,21713274,17
+Pooled trend,2023-07-01,Areas serving Florida,4.20,913,21713274,17
+Pooled trend,2023-07-08,Areas serving Florida,4.28,930,21713274,17
+Pooled trend,2023-07-15,Areas serving Florida,5.08,1102,21713274,17
+Pooled trend,2023-07-22,Areas serving Florida,5.56,1208,21713274,17
+Pooled trend,2023-07-29,Areas serving Florida,6.96,1512,21713274,17
+Pooled trend,2023-08-05,Areas serving Florida,7.73,1678,21713274,17
+Pooled trend,2023-08-12,Areas serving Florida,8.64,1875,21713274,17
+Pooled trend,2023-08-19,Areas serving Florida,9.63,2090,21713274,17
+Pooled trend,2023-08-26,Areas serving Florida,11.15,2422,21713274,17
+Pooled trend,2023-09-02,Areas serving Florida,11.76,2553,21713274,17
+Pooled trend,2023-09-09,Areas serving Florida,10.58,2297,21713274,17
+Pooled trend,2023-09-16,Areas serving Florida,9.34,2027,21713274,17
+Pooled trend,2023-09-23,Areas serving Florida,7.26,1577,21713274,17
+Pooled trend,2023-09-30,Areas serving Florida,6.02,1308,21713274,17
+Pooled trend,2023-10-07,Areas serving Florida,5.07,1100,21713274,17
+Pooled trend,2023-10-14,Areas serving Florida,4.67,1015,21713274,17
+Pooled trend,2023-10-21,Areas serving Florida,4.34,942,21713274,17
+Pooled trend,2023-10-28,Areas serving Florida,3.80,825,21713274,17
+Pooled trend,2023-11-04,Areas serving Florida,3.87,840,21713274,17
+Pooled trend,2023-11-11,Areas serving Florida,3.32,720,21713274,17
+Pooled trend,2023-11-18,Areas serving Florida,3.36,729,21713274,17
+Pooled trend,2023-11-25,Areas serving Florida,3.34,726,21713274,17
+Pooled trend,2023-12-02,Areas serving Florida,3.68,800,21713274,17
+Pooled trend,2023-12-09,Areas serving Florida,4.00,869,21713274,17
+Pooled trend,2023-12-16,Areas serving Florida,5.29,1149,21713274,17
+Pooled trend,2023-12-23,Areas serving Florida,6.65,1444,21713274,17
+Pooled trend,2023-12-30,Areas serving Florida,8.09,1756,21713274,17
+Pooled trend,2024-01-06,Areas serving Florida,9.60,2085,21713274,17
+Pooled trend,2024-01-13,Areas serving Florida,9.53,2069,21713274,17
+Pooled trend,2024-01-20,Areas serving Florida,9.37,2035,21713274,17
+Pooled trend,2024-01-27,Areas serving Florida,9.17,1992,21713274,17
+Pooled trend,2024-02-03,Areas serving Florida,8.89,1931,21713274,17
+Pooled trend,2024-02-10,Areas serving Florida,8.69,1887,21713274,17
+Pooled trend,2024-02-17,Areas serving Florida,7.90,1715,21713274,17
+Pooled trend,2024-02-24,Areas serving Florida,6.79,1474,21713274,17
+Pooled trend,2024-03-02,Areas serving Florida,6.23,1352,21713274,17
+Pooled trend,2024-03-09,Areas serving Florida,5.28,1147,21713274,17
+Pooled trend,2024-03-16,Areas serving Florida,4.01,871,21713274,17
+Pooled trend,2024-03-23,Areas serving Florida,3.40,738,21713274,17
+Pooled trend,2024-03-30,Areas serving Florida,3.01,653,21713274,17
+Pooled trend,2024-04-06,Areas serving Florida,2.52,548,21713274,17
+Pooled trend,2024-04-13,Areas serving Florida,2.03,441,21713274,17
+Pooled trend,2024-04-20,Areas serving Florida,1.74,378,21713274,17
+Pooled trend,2023-05-06,Reporting U.S. areas,2.85,9454,331687989,805
+Pooled trend,2023-05-13,Reporting U.S. areas,2.77,9184,331759120,807
+Pooled trend,2023-05-20,Reporting U.S. areas,2.49,8256,331759120,807
+Pooled trend,2023-05-27,Reporting U.S. areas,2.30,7638,331759120,807
+Pooled trend,2023-06-03,Reporting U.S. areas,2.17,7210,331703659,806
+Pooled trend,2023-06-10,Reporting U.S. areas,2.00,6646,331703659,806
+Pooled trend,2023-06-17,Reporting U.S. areas,1.92,6369,331703659,806
+Pooled trend,2023-06-24,Reporting U.S. areas,1.87,6197,331759120,807
+Pooled trend,2023-07-01,Reporting U.S. areas,1.87,6218,331703659,806
+Pooled trend,2023-07-08,Reporting U.S. areas,1.88,6222,331645497,805
+Pooled trend,2023-07-15,Reporting U.S. areas,2.14,7108,331743450,806
+Pooled trend,2023-07-22,Reporting U.S. areas,2.42,8032,331687989,805
+Pooled trend,2023-07-29,Reporting U.S. areas,2.73,9052,331513161,803
+Pooled trend,2023-08-05,Reporting U.S. areas,3.11,10314,331564507,804
+Pooled trend,2023-08-12,Reporting U.S. areas,3.80,12611,331703659,806
+Pooled trend,2023-08-19,Reporting U.S. areas,4.54,15063,331703659,806
+Pooled trend,2023-08-26,Reporting U.S. areas,5.25,17411,331690237,805
+Pooled trend,2023-09-02,Reporting U.S. areas,5.69,18868,331703659,806
+Pooled trend,2023-09-09,Reporting U.S. areas,6.18,20508,331591890,803
+Pooled trend,2023-09-16,Reporting U.S. areas,5.93,19667,331703659,806
+Pooled trend,2023-09-23,Reporting U.S. areas,5.75,19055,331668484,804
+Pooled trend,2023-09-30,Reporting U.S. areas,5.47,18148,331645457,804
+Pooled trend,2023-10-07,Reporting U.S. areas,5.05,16763,331739889,804
+Pooled trend,2023-10-14,Reporting U.S. areas,4.87,16155,331617921,803
+Pooled trend,2023-10-21,Reporting U.S. areas,4.88,16193,331527949,803
+Pooled trend,2023-10-28,Reporting U.S. areas,4.75,15760,331752264,806
+Pooled trend,2023-11-04,Reporting U.S. areas,4.63,15353,331696803,805
+Pooled trend,2023-11-11,Reporting U.S. areas,4.89,16235,331689604,804
+Pooled trend,2023-11-18,Reporting U.S. areas,5.46,18118,331582632,802
+Pooled trend,2023-11-25,Reporting U.S. areas,5.86,19443,331552144,800
+Pooled trend,2023-12-02,Reporting U.S. areas,6.75,22402,331732816,805
+Pooled trend,2023-12-09,Reporting U.S. areas,7.06,23418,331525548,803
+Pooled trend,2023-12-16,Reporting U.S. areas,7.71,25575,331724071,804
+Pooled trend,2023-12-23,Reporting U.S. areas,8.87,29409,331374491,799
+Pooled trend,2023-12-30,Reporting U.S. areas,10.49,34792,331609138,802
+Pooled trend,2024-01-06,Reporting U.S. areas,10.79,35800,331752264,806
+Pooled trend,2024-01-13,Reporting U.S. areas,9.90,32852,331752264,806
+Pooled trend,2024-01-20,Reporting U.S. areas,8.02,26606,331745065,805
+Pooled trend,2024-01-27,Reporting U.S. areas,6.82,22629,331653426,804
+Pooled trend,2024-02-03,Reporting U.S. areas,6.26,20770,331694028,804
+Pooled trend,2024-02-10,Reporting U.S. areas,6.44,21369,331752264,806
+Pooled trend,2024-02-17,Reporting U.S. areas,5.72,18972,331725686,805
+Pooled trend,2024-02-24,Reporting U.S. areas,5.22,17309,331734482,805
+Pooled trend,2024-03-02,Reporting U.S. areas,4.56,15138,331725009,803
+Pooled trend,2024-03-09,Reporting U.S. areas,4.04,13391,331727283,804
+Pooled trend,2024-03-16,Reporting U.S. areas,3.23,10717,331524790,802
+Pooled trend,2024-03-23,Reporting U.S. areas,2.82,9343,331690560,803
+Pooled trend,2024-03-30,Reporting U.S. areas,2.42,8014,331697416,804
+Pooled trend,2024-04-06,Reporting U.S. areas,2.21,7318,331741338,806
+Pooled trend,2024-04-13,Reporting U.S. areas,1.93,6406,331496029,802
+Pooled trend,2024-04-20,Reporting U.S. areas,1.69,5615,331678960,804
+South Florida trend,2023-05-06,Miami-Dade / Broward area,5.0,235,4743946,1
+South Florida trend,2023-05-13,Miami-Dade / Broward area,4.7,224,4743946,1
+South Florida trend,2023-05-20,Miami-Dade / Broward area,4.8,228,4743946,1
+South Florida trend,2023-05-27,Miami-Dade / Broward area,4.6,218,4743946,1
+South Florida trend,2023-06-03,Miami-Dade / Broward area,4.4,210,4743946,1
+South Florida trend,2023-06-10,Miami-Dade / Broward area,5.3,250,4743946,1
+South Florida trend,2023-06-17,Miami-Dade / Broward area,4.3,204,4743946,1
+South Florida trend,2023-06-24,Miami-Dade / Broward area,5.2,246,4743946,1
+South Florida trend,2023-07-01,Miami-Dade / Broward area,5.4,254,4743946,1
+South Florida trend,2023-07-08,Miami-Dade / Broward area,5.9,282,4743946,1
+South Florida trend,2023-07-15,Miami-Dade / Broward area,6.6,312,4743946,1
+South Florida trend,2023-07-22,Miami-Dade / Broward area,6.4,303,4743946,1
+South Florida trend,2023-07-29,Miami-Dade / Broward area,7.4,352,4743946,1
+South Florida trend,2023-08-05,Miami-Dade / Broward area,8.2,390,4743946,1
+South Florida trend,2023-08-12,Miami-Dade / Broward area,8.3,394,4743946,1
+South Florida trend,2023-08-19,Miami-Dade / Broward area,8.6,410,4743946,1
+South Florida trend,2023-08-26,Miami-Dade / Broward area,9.9,468,4743946,1
+South Florida trend,2023-09-02,Miami-Dade / Broward area,10.1,477,4743946,1
+South Florida trend,2023-09-09,Miami-Dade / Broward area,8.4,399,4743946,1
+South Florida trend,2023-09-16,Miami-Dade / Broward area,7.4,353,4743946,1
+South Florida trend,2023-09-23,Miami-Dade / Broward area,6.0,286,4743946,1
+South Florida trend,2023-09-30,Miami-Dade / Broward area,4.2,201,4743946,1
+South Florida trend,2023-10-07,Miami-Dade / Broward area,3.9,183,4743946,1
+South Florida trend,2023-10-14,Miami-Dade / Broward area,3.1,147,4743946,1
+South Florida trend,2023-10-21,Miami-Dade / Broward area,2.4,112,4743946,1
+South Florida trend,2023-10-28,Miami-Dade / Broward area,2.4,115,4743946,1
+South Florida trend,2023-11-04,Miami-Dade / Broward area,2.4,112,4743946,1
+South Florida trend,2023-11-11,Miami-Dade / Broward area,2.2,104,4743946,1
+South Florida trend,2023-11-18,Miami-Dade / Broward area,2.0,93,4743946,1
+South Florida trend,2023-11-25,Miami-Dade / Broward area,2.3,108,4743946,1
+South Florida trend,2023-12-02,Miami-Dade / Broward area,3.0,142,4743946,1
+South Florida trend,2023-12-09,Miami-Dade / Broward area,3.5,166,4743946,1
+South Florida trend,2023-12-16,Miami-Dade / Broward area,4.5,214,4743946,1
+South Florida trend,2023-12-23,Miami-Dade / Broward area,5.9,281,4743946,1
+South Florida trend,2023-12-30,Miami-Dade / Broward area,7.4,351,4743946,1
+South Florida trend,2024-01-06,Miami-Dade / Broward area,9.8,464,4743946,1
+South Florida trend,2024-01-13,Miami-Dade / Broward area,8.4,399,4743946,1
+South Florida trend,2024-01-20,Miami-Dade / Broward area,9.0,428,4743946,1
+South Florida trend,2024-01-27,Miami-Dade / Broward area,8.6,408,4743946,1
+South Florida trend,2024-02-03,Miami-Dade / Broward area,7.9,373,4743946,1
+South Florida trend,2024-02-10,Miami-Dade / Broward area,6.7,317,4743946,1
+South Florida trend,2024-02-17,Miami-Dade / Broward area,5.7,272,4743946,1
+South Florida trend,2024-02-24,Miami-Dade / Broward area,4.9,231,4743946,1
+South Florida trend,2024-03-02,Miami-Dade / Broward area,4.4,211,4743946,1
+South Florida trend,2024-03-09,Miami-Dade / Broward area,3.9,187,4743946,1
+South Florida trend,2024-03-16,Miami-Dade / Broward area,2.7,127,4743946,1
+South Florida trend,2024-03-23,Miami-Dade / Broward area,2.1,101,4743946,1
+South Florida trend,2024-03-30,Miami-Dade / Broward area,1.7,81,4743946,1
+South Florida trend,2024-04-06,Miami-Dade / Broward area,1.6,77,4743946,1
+South Florida trend,2024-04-13,Miami-Dade / Broward area,1.4,66,4743946,1
+South Florida trend,2024-04-20,Miami-Dade / Broward area,1.1,51,4743946,1
+South Florida trend,2023-05-06,Palm Beach / St. Lucie area,4.1,84,2028235,1
+South Florida trend,2023-05-13,Palm Beach / St. Lucie area,4.2,85,2028235,1
+South Florida trend,2023-05-20,Palm Beach / St. Lucie area,3.9,80,2028235,1
+South Florida trend,2023-05-27,Palm Beach / St. Lucie area,3.6,74,2028235,1
+South Florida trend,2023-06-03,Palm Beach / St. Lucie area,3.3,67,2028235,1
+South Florida trend,2023-06-10,Palm Beach / St. Lucie area,3.8,77,2028235,1
+South Florida trend,2023-06-17,Palm Beach / St. Lucie area,4.2,85,2028235,1
+South Florida trend,2023-06-24,Palm Beach / St. Lucie area,4.2,85,2028235,1
+South Florida trend,2023-07-01,Palm Beach / St. Lucie area,4.1,84,2028235,1
+South Florida trend,2023-07-08,Palm Beach / St. Lucie area,4.6,94,2028235,1
+South Florida trend,2023-07-15,Palm Beach / St. Lucie area,5.6,114,2028235,1
+South Florida trend,2023-07-22,Palm Beach / St. Lucie area,6.5,132,2028235,1
+South Florida trend,2023-07-29,Palm Beach / St. Lucie area,8.2,167,2028235,1
+South Florida trend,2023-08-05,Palm Beach / St. Lucie area,7.9,160,2028235,1
+South Florida trend,2023-08-12,Palm Beach / St. Lucie area,11.7,238,2028235,1
+South Florida trend,2023-08-19,Palm Beach / St. Lucie area,13.1,265,2028235,1
+South Florida trend,2023-08-26,Palm Beach / St. Lucie area,11.9,242,2028235,1
+South Florida trend,2023-09-02,Palm Beach / St. Lucie area,12.4,252,2028235,1
+South Florida trend,2023-09-09,Palm Beach / St. Lucie area,9.6,195,2028235,1
+South Florida trend,2023-09-16,Palm Beach / St. Lucie area,8.2,167,2028235,1
+South Florida trend,2023-09-23,Palm Beach / St. Lucie area,5.5,111,2028235,1
+South Florida trend,2023-09-30,Palm Beach / St. Lucie area,4.9,100,2028235,1
+South Florida trend,2023-10-07,Palm Beach / St. Lucie area,4.3,87,2028235,1
+South Florida trend,2023-10-14,Palm Beach / St. Lucie area,3.6,74,2028235,1
+South Florida trend,2023-10-21,Palm Beach / St. Lucie area,4.7,95,2028235,1
+South Florida trend,2023-10-28,Palm Beach / St. Lucie area,3.4,69,2028235,1
+South Florida trend,2023-11-04,Palm Beach / St. Lucie area,4.0,82,2028235,1
+South Florida trend,2023-11-11,Palm Beach / St. Lucie area,3.1,62,2028235,1
+South Florida trend,2023-11-18,Palm Beach / St. Lucie area,2.9,58,2028235,1
+South Florida trend,2023-11-25,Palm Beach / St. Lucie area,1.9,38,2028235,1
+South Florida trend,2023-12-02,Palm Beach / St. Lucie area,3.9,80,2028235,1
+South Florida trend,2023-12-09,Palm Beach / St. Lucie area,4.1,83,2028235,1
+South Florida trend,2023-12-16,Palm Beach / St. Lucie area,5.2,106,2028235,1
+South Florida trend,2023-12-23,Palm Beach / St. Lucie area,7.0,142,2028235,1
+South Florida trend,2023-12-30,Palm Beach / St. Lucie area,9.7,196,2028235,1
+South Florida trend,2024-01-06,Palm Beach / St. Lucie area,10.5,213,2028235,1
+South Florida trend,2024-01-13,Palm Beach / St. Lucie area,10.6,215,2028235,1
+South Florida trend,2024-01-20,Palm Beach / St. Lucie area,10.4,210,2028235,1
+South Florida trend,2024-01-27,Palm Beach / St. Lucie area,9.6,194,2028235,1
+South Florida trend,2024-02-03,Palm Beach / St. Lucie area,8.7,177,2028235,1
+South Florida trend,2024-02-10,Palm Beach / St. Lucie area,9.3,188,2028235,1
+South Florida trend,2024-02-17,Palm Beach / St. Lucie area,8.6,174,2028235,1
+South Florida trend,2024-02-24,Palm Beach / St. Lucie area,7.0,141,2028235,1
+South Florida trend,2024-03-02,Palm Beach / St. Lucie area,5.8,117,2028235,1
+South Florida trend,2024-03-09,Palm Beach / St. Lucie area,4.7,95,2028235,1
+South Florida trend,2024-03-16,Palm Beach / St. Lucie area,3.8,78,2028235,1
+South Florida trend,2024-03-23,Palm Beach / St. Lucie area,3.5,70,2028235,1
+South Florida trend,2024-03-30,Palm Beach / St. Lucie area,2.8,56,2028235,1
+South Florida trend,2024-04-06,Palm Beach / St. Lucie area,2.5,50,2028235,1
+South Florida trend,2024-04-13,Palm Beach / St. Lucie area,1.9,38,2028235,1
+South Florida trend,2024-04-20,Palm Beach / St. Lucie area,1.3,27,2028235,1
